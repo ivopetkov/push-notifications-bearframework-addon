@@ -26,6 +26,7 @@
         "ivopetkov/locks-bearframework-addon": "1.*",
         "ivopetkov/client-packages-bearframework-addon": "1.*",
         "minishlink/web-push": "11.*",
+        "php-http/guzzle7-adapter": "1.*",
         "ext-gmp": "*"
     },
     "require-dev": {
